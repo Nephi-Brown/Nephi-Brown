@@ -1,119 +1,68 @@
-# Hi there 👋 I'm Nephi Brown
 
-Software Developer | Software Engineering Student  
-📍 York, England, UK
+# Hi, I'm Nephi Brown 👋
 
-Welcome to my GitHub profile.
+**Robotics Engineering Student | Software Development | Autonomous Systems & Practical Engineering**
 
-I am currently studying **Software Development at Brigham Young University–Idaho** and building projects in **Python, C#, C++, and JavaScript**.
+I'm studying Robotics Engineering at the **University of York** and Software Development at **Brigham Young University–Idaho**.
 
-My focus is on **full-stack development, systems programming, and scalable software solutions**. I enjoy designing systems that solve real-world problems and developing reliable applications using modern technologies.
+I like projects where software has to do something useful in the real world: making sense of inputs, working with physical systems, and behaving reliably when conditions aren't ideal. My interests include autonomous robotics, embedded systems, engineering testing, and the software that supports complex systems.
 
-I combine software engineering skills with **extensive leadership and project management experience**, delivering complex technical initiatives in Agile environments.
+## Featured projects
 
----
+### 🧭 ENG002 — Autonomous Maze-Solving Robot
 
-# 🧰 Technologies & Tools
+**[Source code](https://github.com/Nephi-Brown/ENG002)**
 
-### Programming Languages
-C# | C++ | Python | JavaScript | TypeScript
+An autonomous robot designed to navigate a maze using **Time-of-Flight (ToF) distance sensors** and **wall-following algorithms**. This project demonstrates how sensor readings can inform navigation decisions in a physical robotic system.
 
-### Web Development
-HTML | CSS | REST APIs | JSON | Node.js | React | Next.js
+**Relevant areas:** autonomous navigation, ToF sensors, wall-following algorithms, robotics, and sensor integration.
 
-### Databases
-PostgreSQL | MySQL | SQLite | pgAdmin4 | JSON Data Structures | CSV Data Storage | MongoDB
+### ✈️ AeroResponse — Aircraft Emergency Response Training Simulator
 
-### Tools & Platforms
-Git | GitHub | GitHub Projects (Kanban) | Trello | VS Code
+**[Live website](https://aeroresponse.onrender.com/) · [Source code](https://github.com/MCLELLANINTERNATIONAL/AeroResponse)**
 
-### DevOps & Containers
-Docker | Containerized Development Environments
+A browser-based aviation emergency training project built around interactive cockpit scenarios, procedural decision-making, and performance feedback. It brings together simulation, application logic, and data-driven assessment.
 
-### Testing & Quality Assurance
-pytest | Squash Test Management | API Testing | Integration Testing | System Testing
+**Relevant areas:** C#/.NET, simulation software, systems integration, testing, and user-facing technical tools.
 
-### Development Practices
-Agile | Scrum | Kanban | Object-Oriented Programming | Software Testing | Version Control
+### 📚 Royal Treasury — Tabletop RPG Reference Compendium
 
----
+**[Live website](https://royal-treasury.onrender.com/) · [Source code](https://github.com/King-of-the-End/Royal-Treasury)**
 
-# 🚀 Project Experience
+A web-based reference for tabletop role-playing content, bringing rules, character options, spells, items, and creature information into one navigable application. The project is an example of making complex information easier to organise and access.
 
-## Software Development Projects | BYU-Idaho
+**Relevant areas:** C#/.NET, component-based web applications, information organisation, debugging, and deployment.
 
+### 🤖 Robotic Head Research & Development — University of York
 
-### Task List Application (TypeScript)
-https://github.com/Nephi-Brown/react-todo-list
-- Developed a task management application using **TypeScript and Node.js** to manage task creation, updates, and storage.
-- Implemented **asynchronous operations and recursion** to manage nested task structures.
-- Structured the project with **interfaces and classes** to improve maintainability and scalability.
+Contributed to a robotic head with coordinated eye and mouth movement. Worked with a team on software–hardware integration and produced technical documentation to support further development.
 
----
+### 🦾 Autonomous Ball-Collecting Robot
 
-### Chamber of Commerce Web Application
-https://github.com/Nephi-Brown/wdd230/chamber
-- Developed a **responsive web application** using **HTML, CSS, and JavaScript**.
-- Implemented **dynamic data loading using JSON and DOM manipulation**.
-- Integrated **external APIs to display live weather and business directory data**.
+Assisted with a Python-based autonomous robot designed to navigate an area and collect balls. This gave me experience applying programming and problem-solving to a physical robotic task.
 
----
+## Additional programming and engineering projects
 
-# 🌱 Currently Learning
+These repositories show some of the smaller projects and experiments I've worked on alongside larger applications and robotics work.
 
-- Software architecture  
-- Data structures and algorithms  
-- Advanced software testing  
-- Full-stack web development  
+| Project | What it focuses on |
+| --- | --- |
+| **[C++ Web Scraper](https://github.com/Nephi-Brown/cpp-web-scraper)** | Exploring web data extraction using C++. |
+| **[Rust CRUD API](https://github.com/Nephi-Brown/rust_crud_api)** | Working with API design and create/read/update/delete operations in Rust. |
+| **[Kotlin Text Extractor](https://github.com/Nephi-Brown/kotlin-text-extractor)** | Exploring text extraction with Kotlin. |
+
+## Technical interests and skills
+
+- **Programming:** Python, C++, C#, Java, JavaScript, TypeScript; additional projects in Rust and Kotlin
+- **Robotics:** autonomous systems, ToF distance sensing, wall-following navigation, sensors and actuators, software–hardware integration
+- **Software:** web applications, APIs, data handling, software architecture
+- **Engineering practices:** testing, debugging, documentation, collaborative development
+- **Tools:** Git, GitHub, Docker, VS Code
+
+## What I'd like to work on
+
+I'm particularly interested in **autonomous vehicles, reliable embedded and control systems, sensor-driven software, and engineering projects that move from a prototype to real-world testing**. I enjoy the less glamorous but important parts of engineering too: investigating faults, improving a design, and documenting what changed so someone else can build on it.
 
 ---
 
-# 👯 Looking to Collaborate On
-
-- Open-source software projects  
-- Full-stack web applications  
-- Systems programming  
-- Developer tools and platforms  
-
----
-
-# 💬 Ask Me About
-
-- Software development projects  
-- Agile project management  
-- Full-stack web development  
-- Building scalable systems  
-
----
-
-# 🎯 Career Goals
-
-My goal is to build a career as a **software engineer** working on complex systems and scalable applications.
-
-I am particularly interested in opportunities involving:
-
-- Software engineering  
-- Full-stack development  
-- Systems development  
-- Aerospace and technology platforms  
-
----
-
-# 📫 Connect With Me
-
-📍 Edinburgh, Scotland, UK  
-
-🔗 LinkedIn  
-www.linkedin.com/in/nephi-brown-7669aa367
-
-💻 GitHub  
-https://github.com/Nephi-Brown
-
-📫 Email  
-nephi1brown@gmail.com
-
----
-
-# ⚡ Fun Fact
-
-Alongside studying **software design** at BYU-I, I also study **robotics engineering** at the University of York in York, UK
+📍 UK · **[LinkedIn](https://www.linkedin.com/in/nephi-brown/)**
